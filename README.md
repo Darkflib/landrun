@@ -42,7 +42,7 @@ User-visible policy and compatibility changes are recorded in the
 
 - Linux kernel 5.13 or later with Landlock enabled
 - Linux kernel 6.7 or later for network restrictions (TCP bind/connect)
-- Go 1.24 or later (for building from source)
+- Go 1.25 or later (for building from source)
 
 > By default landrun targets the highest Landlock ABI (v9). On older kernels, pass `--best-effort` so it gracefully degrades to the best ABI the running kernel supports (see [Best-Effort Mode](#best-effort-mode)).
 
